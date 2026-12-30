@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">EYEQ</string>
+    <string name="app_header_title">EYEQ APP</string>
+    <string name="app_tagline">A Fun and Interactive Eye Testing Application</string>
+
+    <!-- Primary Home Screen Buttons -->
+    <string name="btn_visual_acuity">VISUAL ACUITY TEST</string>
+    <string name="btn_vision_directional">VISION DIRECTIONAL TEST</string>
+    <string name="btn_colour_blindness">COLOUR BLINDNESS TEST</string>
+    <string name="btn_odd_colour_out">ODD COLOUR OUT</string>
+    <string name="btn_eye_awareness_quiz">EYE AWARENESS QUIZ</string>
+    <string name="btn_fun_iq_games">FUN IQ GAMES</string>
+
+    <!-- Fun IQ Games Submenu Buttons -->
+    <string name="btn_tap_game">TAP GAME</string>
+    <string name="btn_number_hunt">NUMBER HUNT GAME</string>
+    <string name="btn_number_sequence">NUMBER SEQUENCE GAME</string>
+    <string name="btn_memory_match">MEMORY MATCH GAME</string>
+    <string name="btn_mind_mirror">MIND MIRROR GAME</string>
+
+    <!-- Common Actions -->
+    <string name="btn_main_menu">MAIN MENU</string>
+    <string name="btn_retry_test">RETRY TEST</string>
+    <string name="btn_play_again">PLAY AGAIN</string>
+    <string name="btn_continue">CONTINUE</string>
+    <string name="btn_start">START</string>
+    <string name="btn_start_test">START TEST</string>
+    <string name="btn_back">Back</string>
+    <string name="cd_profile">Profile</string>
+    <string name="cd_history">History</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_eyeq_logo">EyeQ Application Logo</string>
+
+    <!-- Placeholder Phase Notice -->
+    <string name="phase_pending_note">This module is wired into navigation and will be fully implemented in the upcoming build phase.</string>
+    <string name="medical_disclaimer_short">Informal educational self-screening only. EyeQ does not diagnose eye diseases or replace a professional eye examination.</string>
+</resources>

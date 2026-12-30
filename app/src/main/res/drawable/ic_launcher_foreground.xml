@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer blue EyeQ ring -->
+    <path
+        android:fillColor="#FF1CA3EC"
+        android:pathData="M54,20a34,34 0,1 0,0.01 0z" />
+    <!-- White sclera -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,30a24,24 0,1 0,0.01 0z" />
+    <!-- Warm brown iris matching original EyeQ logo -->
+    <path
+        android:fillColor="#FF7A4426"
+        android:pathData="M54,39a15,15 0,1 0,0.01 0z" />
+    <!-- Darker iris rim -->
+    <path
+        android:fillColor="#FF4F2B16"
+        android:pathData="M54,42a12,12 0,1 0,0.01 0z" />
+    <!-- Pupil -->
+    <path
+        android:fillColor="#FF111111"
+        android:pathData="M54,47a7,7 0,1 0,0.01 0z" />
+    <!-- Corneal highlight -->
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M48,46a3,3 0,1 0,0.01 0z" />
+    <path
+        android:fillColor="#99FFFFFF"
+        android:pathData="M59,58a1.5,1.5 0,1 0,0.01 0z" />
+</vector>
