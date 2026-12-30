@@ -76,6 +76,10 @@ Outputs:
 - Development History: see [DEVELOPMENT_PROGRESS.md](DEVELOPMENT_PROGRESS.md)
 - Play Store Listing & Data Safety: see [PLAY_STORE_LISTING.md](PLAY_STORE_LISTING.md)
 
+## Demo Video
+
+[Watch the EyeQ Application Demo](https://drive.google.com/file/d/1r1AnATwB9dbL_ExX0WpaKX2R0yS3Y9qf/view?usp=sharing)
+
 ## Privacy & Security
 - Only `android.permission.VIBRATE` is requested.
 - `android:allowBackup="false"` prevents silent cloud backup of personal results.
